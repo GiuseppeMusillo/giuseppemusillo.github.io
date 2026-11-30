@@ -1,10 +1,11 @@
 ---
 title: "AI at the Gate: Platform Answers and the Supply of News"
 authors:
+- Kian Abbas Nejad
 - admin
 - Till Wicker
 - Niccolò Zaccaria
-summary: T. Wicker and N. Zaccaria
+summary: K. Abbas Nejad, T. Wicker and N. Zaccaria
 tags:
 date: '2026-10-01T00:00:00Z'
 
